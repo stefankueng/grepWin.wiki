@@ -6,7 +6,7 @@ However, simply launching grepWin from within Visual Studio means you still need
 
 The following screenshot shows how to setup the external tool entry for grepWin to use the solution directory as the starting search path: 
 
-![](https://github.com/stefankueng/grepWin/blob/main/src/Resources/vs9-tools-grepwin-prj.png)
+![](https://github.com/stefankueng/grepWin/blob/main/src/Resources/vs9-tools-grepwin-sln.png)
 
 You may need to change the path to the grepWin executable specified in the **Command** field to reflect your installation. Unfortunately, the **External Tools** dialog of Visual Studio does not allow the use of environment variables, as in `%ProgramFiles%`. 
 
